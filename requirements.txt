@@ -1,0 +1,6 @@
+numpy
+opencc
+librosa
+torch
+regex
+more_itertools
