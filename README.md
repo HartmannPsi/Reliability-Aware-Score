@@ -1,6 +1,10 @@
 # Reliability-Aware Score
 
-This repository contains the open-source code for the core evaluation components of our paper on reliability-aware automatic speech recognition (ASR): the definition of **RAS (Reliability-Aware Score)** and the code used to **fit the trade-off parameter `alpha` from human preference annotations**. The corresponding paper will be uploaded to **arXiv soon**.
+<div align="center" style="display: flex; justify-content: center; margin-top: 10px;">
+  <a href="https://arxiv.org/abs/2604.24278"><img src="https://img.shields.io/badge/arXiv-2604.24278-AD1C18" style="margin-right: 5px;"></a>
+</div>
+
+This repository contains the open-source code for the core evaluation components of our paper on reliability-aware automatic speech recognition (ASR): the definition of **RAS (Reliability-Aware Score)** and the code used to **fit the trade-off parameter `alpha` from human preference annotations**. The corresponding paper is available on arXiv now.
 
 ## What is included
 
@@ -183,5 +187,16 @@ Because this release is extracted from the paper codebase, you will likely need 
 
 ## Citation
 
-If you use this code, please cite our paper. The arXiv link will be added here once the preprint is online.
+If you use this code, please cite our paper:
 
+```bibtex
+@misc{huang2026rasreliabilityorientedmetric,
+      title={RAS: a Reliability Oriented Metric for Automatic Speech Recognition}, 
+      author={Wenbin Huang and Yuhang Qiu and Bohan Li and Yiwei Guo and Jing Peng and Hankun Wang and Xie Chen and Kai Yu},
+      year={2026},
+      eprint={2604.24278},
+      archivePrefix={arXiv},
+      primaryClass={cs.SD},
+      url={https://arxiv.org/abs/2604.24278}, 
+}
+```
